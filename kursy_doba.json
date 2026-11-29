@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24 09:50:10",
-    "USDC": 0.2403821,
-    "WETH": 6.0295435e-05,
-    "WETH_viaUSDC": 0.000101930247,
-    "diff_pct": 0.513295,
-    "prefer": "viaUSDC",
-    "pool": {
-      "address_usdc": "0xca71156bFe3bBecb281B78BF8bd9C083D1db222b",
-      "address_weth": "0x4F4F6a4f5A28420B57A49Fe5cc935b441BB52456",
-      "krs_usdc": 4019.480117092645,
-      "usdc": 0.007384,
-      "krs_weth": 7724.574909092108,
-      "weth": 0.20531580877651007,
-      "value_usd": 3307.26,
-      "value_eth": 1.402393,
-      "value_pln": 12997.91
-    },
-    "ETHPLN": 9268.38,
-    "ETHUSD": 2358.3
-  },
-  {
     "timestamp": "2026-10-24 13:39:38",
     "USDC": 0.2403821,
     "WETH": 6.0295435e-05,
@@ -3022,5 +3001,26 @@
     },
     "ETHPLN": 6617.07,
     "ETHUSD": 1624.63
+  },
+  {
+    "timestamp": "2026-11-29 18:06:38",
+    "USDC": 0.2403821,
+    "WETH": 6.0295435e-05,
+    "WETH_viaUSDC": 0.000145226678,
+    "diff_pct": 0.826493,
+    "prefer": "viaUSDC",
+    "pool": {
+      "address_usdc": "0xca71156bFe3bBecb281B78BF8bd9C083D1db222b",
+      "address_weth": "0x4F4F6a4f5A28420B57A49Fe5cc935b441BB52456",
+      "krs_usdc": 4019.480117092645,
+      "usdc": 0.007384,
+      "krs_weth": 7724.574909092108,
+      "weth": 0.20531580877651007,
+      "value_usd": 3162.91,
+      "value_eth": 1.91087,
+      "value_pln": 12887.94
+    },
+    "ETHPLN": 6744.54,
+    "ETHUSD": 1655.22
   }
 ]
