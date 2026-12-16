@@ -1,20 +1,20 @@
 {
   "USDC": 0.2403821,
   "WETH": 6.0295435e-05,
-  "WETH_viaUSDC": 0.000172828591,
-  "diff_pct": 0.965436,
+  "WETH_viaUSDC": 0.000182479525,
+  "diff_pct": 1.006563,
   "prefer": "viaUSDC",
   "pool": {
     "address_usdc": "0xca71156bFe3bBecb281B78BF8bd9C083D1db222b",
     "address_weth": "0x4F4F6a4f5A28420B57A49Fe5cc935b441BB52456",
     "krs_usdc": 4019.480117092645,
     "usdc": 0.007384,
-    "krs_weth": 7724.574909092108,
+    "krs_weth": 7720.296472798731,
     "weth": 0.20531580877651007,
-    "value_usd": 3108.64,
-    "value_eth": 2.23503,
-    "value_pln": 12903.99
+    "value_usd": 3092.5,
+    "value_eth": 2.34759,
+    "value_pln": 12957.97
   },
-  "ETHPLN": 5773.52,
-  "ETHUSD": 1390.87
+  "ETHPLN": 5519.69,
+  "ETHUSD": 1317.31
 }
